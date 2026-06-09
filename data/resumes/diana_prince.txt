@@ -1,0 +1,18 @@
+Diana Prince
+Email: diana.prince@example.com | Phone: 555-0199
+
+PROFESSIONAL SUMMARY
+Experienced Technical Product Manager specializing in building systems and integrating solutions.
+
+TECHNICAL SKILLS
+Project Management, Agile, Scrum, Jira, Tableau, SQL
+
+WORK EXPERIENCE
+Senior Product Manager at Justice Analytics | Oct 2021 - Present
+Led product vision, roadmap, and sprint planning in Jira. Managed cross-functional Agile teams. Tracked analytics in Tableau.
+
+Product Owner at Athena Tech | Sep 2017 - Sep 2021
+Gathered requirements and managed product backlog using Scrum methodologies. Conducted SQL queries for usage audits.
+
+EDUCATION
+Master of Business Administration, Georgetown University

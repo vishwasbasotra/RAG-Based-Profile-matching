@@ -1,0 +1,18 @@
+Sarah Connor
+Email: sarah.connor@example.com | Phone: 555-0199
+
+PROFESSIONAL SUMMARY
+Experienced Senior Backend Developer specializing in building systems and integrating solutions.
+
+TECHNICAL SKILLS
+Python, FastAPI, Docker, Kubernetes, AWS, SQL, Git
+
+WORK EXPERIENCE
+Senior Backend Architect at CloudWorks | Mar 2021 - Present
+Designed scalable REST APIs using FastAPI and Python. Containerized microservices using Docker and deployed on Kubernetes on AWS.
+
+Software Engineer at WebSolutions | Jul 2018 - Feb 2021
+Built backend systems using Django and SQL databases. Conducted CI/CD deployments and Git version control.
+
+EDUCATION
+Bachelor of Technology in Information Technology, MIT

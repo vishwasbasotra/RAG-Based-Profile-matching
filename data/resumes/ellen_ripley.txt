@@ -1,0 +1,18 @@
+Ellen Ripley
+Email: ellen.ripley@example.com | Phone: 555-0199
+
+PROFESSIONAL SUMMARY
+Experienced DevOps Architect specializing in building systems and integrating solutions.
+
+TECHNICAL SKILLS
+AWS, Terraform, Ansible, Docker, Kubernetes, Jenkins, Linux, Python
+
+WORK EXPERIENCE
+Principal DevOps Engineer at OrbitSys | Feb 2020 - Present
+Automated infrastructure deployments using Terraform and Ansible. Managed Kubernetes clusters and Jenkins CI/CD on AWS.
+
+Systems Administrator at Weyland Corp | Aug 2016 - Jan 2020
+Maintained Linux systems and network security. Built Docker containers and scripts in Python.
+
+EDUCATION
+Bachelor of Science in Systems Engineering, University of Washington

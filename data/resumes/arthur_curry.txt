@@ -1,0 +1,18 @@
+Arthur Curry
+Email: arthur.curry@example.com | Phone: 555-0199
+
+PROFESSIONAL SUMMARY
+Experienced Data Engineer specializing in building systems and integrating solutions.
+
+TECHNICAL SKILLS
+Python, SQL, Postgresql, Airflow, Spark, Data Engineering
+
+WORK EXPERIENCE
+Senior Data Engineer at Atlantis Systems | Jan 2023 - Present
+Designed pipelines in Apache Spark and Airflow. Managed relational structures in PostgreSQL.
+
+Data Engineer at Marine Analytics | Jun 2019 - Dec 2022
+Built ETL workflows and optimized SQL database schemas. Managed data streams.
+
+EDUCATION
+Bachelor of Science in Oceanography & IT, University of Maine

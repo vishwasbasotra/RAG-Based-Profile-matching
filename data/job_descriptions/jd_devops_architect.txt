@@ -1,0 +1,12 @@
+Position: Senior DevOps Engineer
+        Location: Hybrid
+        Experience Required: 8+ years
+        
+        We are looking for a DevOps Architect to lead our cloud infrastructure automation. 
+        Required: 8+ years of experience in systems engineering and automation.
+        
+        Key skills:
+        - Terraform (infrastructure as code)
+        - Docker and Kubernetes cluster management
+        - AWS Cloud services
+        - Ansible

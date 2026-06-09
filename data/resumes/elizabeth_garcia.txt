@@ -1,0 +1,18 @@
+Elizabeth Garcia
+Email: elizabeth.garcia@example.com | Phone: 555-0199
+
+PROFESSIONAL SUMMARY
+Experienced Java Developer specializing in building systems and integrating solutions.
+
+TECHNICAL SKILLS
+Java, MySQL, Kubernetes, Docker, Spring Boot, Git, Rest Api
+
+WORK EXPERIENCE
+Software Engineer at DailyBugle Tech (Contract) | Jun 2020 - Dec 2026
+Developed backend services using Java and Spring Boot. Maintained REST APIs and MySQL databases.
+
+Associate Engineer at WebCorp (Contract) | Jun 2020 - Dec 2023
+Assisted in backend Java engineering. Managed database migrations and code commits via Git.
+
+EDUCATION
+Bachelor of Science in Computer Science, Empire State University

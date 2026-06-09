@@ -1,0 +1,18 @@
+Patricia Johnson
+Email: patricia.johnson@example.com | Phone: 555-0199
+
+PROFESSIONAL SUMMARY
+Experienced Senior Backend Developer specializing in building systems and integrating solutions.
+
+TECHNICAL SKILLS
+FastAPI, Docker, Kubernetes, Python
+
+WORK EXPERIENCE
+Senior Backend Architect at CloudWorks (Contract) | Jun 2024 - Dec 2026
+Designed scalable REST APIs using FastAPI and Python. Containerized microservices using Docker and deployed on Kubernetes on AWS.
+
+Software Engineer at WebSolutions (Contract) | Jun 2024 - Dec 2025
+Built backend systems using Django and SQL databases. Conducted CI/CD deployments and Git version control.
+
+EDUCATION
+Bachelor of Technology in Information Technology, MIT

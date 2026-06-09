@@ -1,0 +1,18 @@
+Sarah Thomas
+Email: sarah.thomas@example.com | Phone: 555-0199
+
+PROFESSIONAL SUMMARY
+Experienced Java Developer specializing in building systems and integrating solutions.
+
+TECHNICAL SKILLS
+Java, MySQL, Docker, Kubernetes
+
+WORK EXPERIENCE
+Software Engineer at DailyBugle Tech (Contract) (Contract) | Jun 2018 - Dec 2026
+Developed backend services using Java and Spring Boot. Maintained REST APIs and MySQL databases.
+
+Associate Engineer at WebCorp (Contract) (Contract) | Jun 2018 - Dec 2022
+Assisted in backend Java engineering. Managed database migrations and code commits via Git.
+
+EDUCATION
+Bachelor of Science in Computer Science, Empire State University

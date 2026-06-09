@@ -1,0 +1,18 @@
+Jennifer Brown
+Email: jennifer.brown@example.com | Phone: 555-0199
+
+PROFESSIONAL SUMMARY
+Experienced DevOps Architect specializing in building systems and integrating solutions.
+
+TECHNICAL SKILLS
+AWS, Kubernetes, Terraform, Jenkins, Ansible, Docker
+
+WORK EXPERIENCE
+Principal DevOps Engineer at OrbitSys (Contract) | Jun 2022 - Dec 2026
+Automated infrastructure deployments using Terraform and Ansible. Managed Kubernetes clusters and Jenkins CI/CD on AWS.
+
+Systems Administrator at Weyland Corp (Contract) | Jun 2022 - Dec 2024
+Maintained Linux systems and network security. Built Docker containers and scripts in Python.
+
+EDUCATION
+Bachelor of Science in Systems Engineering, University of Washington

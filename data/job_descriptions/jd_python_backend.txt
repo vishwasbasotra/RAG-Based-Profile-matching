@@ -1,0 +1,12 @@
+Position: Senior Python Developer
+        Location: Remote
+        Experience Required: 6+ years
+        
+        Seeking a Senior Python developer to construct high-performance REST APIs. 
+        Must-have 6+ years of Python software engineering.
+        
+        Tech Stack:
+        - Python
+        - FastAPI or Django
+        - Docker
+        - AWS

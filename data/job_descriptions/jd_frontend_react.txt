@@ -1,0 +1,12 @@
+Position: Frontend Developer (React)
+        Location: On-site
+        Experience Required: 3+ years
+        
+        We are hiring a React developer to join our product team. 
+        Must have at least 3 years of web development experience.
+        
+        Required Stack:
+        - React
+        - TypeScript
+        - JavaScript
+        - Git
